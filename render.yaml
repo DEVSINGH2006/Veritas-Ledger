@@ -12,4 +12,4 @@ services:
       - key: GEMINI_API_KEY
         sync: false
       - key: ALLOWED_ORIGINS
-        value: http://localhost:5173,https://your-netlify-site.netlify.app
+        value: http://localhost:5173,https://veritas-ledger-five.vercel.app
